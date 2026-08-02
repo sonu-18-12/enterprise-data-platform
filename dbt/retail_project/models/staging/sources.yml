@@ -1,0 +1,14 @@
+sources:
+  - name: raw
+
+    database: DE_LEARNING
+
+    schema: RAW
+
+    tables:
+
+      - name: CUSTOMERS
+
+      - name: ORDERS
+
+      - name: PRODUCTS
